@@ -32,6 +32,10 @@ On a recent Debian/Ubuntu system you can get all the dependencies with:
 
  `$ sudo apt install meson libvulkan-dev libglm-dev libassimp-dev libxcb1-dev libxcb-icccm4-dev libwayland-dev wayland-protocols libdrm-dev libgbm-dev`
 
+On a recent openSUSE system you can get all the dependencies with:
+
+ `$ sudo zypper install meson vulkan-devel glm-devel assimp-devel libxcb-devel xcb-util-wm-devel wayland-devel wayland-protocols-devel libdrm-devel libgbm-devel`
+
 # Building and installing
 
 vkmark uses the meson build system.
